@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output (report screen is deployed to the gh-pages branch, not committed here)
+report-screen/dist/
+
+# .NET build artifacts
+bin/
+obj/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Assignment document (exam material - not part of the solution)
+*.pdf
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vs/

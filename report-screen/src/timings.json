@@ -1,0 +1,418 @@
+[
+  {
+    "targil_id": 1,
+    "targil": "a + b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0024932
+  },
+  {
+    "targil_id": 1,
+    "targil": "a + b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0015746999997645617
+  },
+  {
+    "targil_id": 1,
+    "targil": "a + b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.0042022000000088156
+  },
+  {
+    "targil_id": 1,
+    "targil": "a + b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.283227
+  },
+  {
+    "targil_id": 2,
+    "targil": "c * 2",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0019272
+  },
+  {
+    "targil_id": 2,
+    "targil": "c * 2",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0006475000000136788
+  },
+  {
+    "targil_id": 2,
+    "targil": "c * 2",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.006789900000001126
+  },
+  {
+    "targil_id": 2,
+    "targil": "c * 2",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.266809
+  },
+  {
+    "targil_id": 3,
+    "targil": "a - b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0020225
+  },
+  {
+    "targil_id": 3,
+    "targil": "a - b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0013590999997177278
+  },
+  {
+    "targil_id": 3,
+    "targil": "a - b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.004842100000018945
+  },
+  {
+    "targil_id": 3,
+    "targil": "a - b",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.283398
+  },
+  {
+    "targil_id": 4,
+    "targil": "d / 4",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0020353
+  },
+  {
+    "targil_id": 4,
+    "targil": "d / 4",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0009669000000940287
+  },
+  {
+    "targil_id": 4,
+    "targil": "d / 4",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.005579899999986537
+  },
+  {
+    "targil_id": 4,
+    "targil": "d / 4",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.292744
+  },
+  {
+    "targil_id": 5,
+    "targil": "(a + b) * 8",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0019017
+  },
+  {
+    "targil_id": 5,
+    "targil": "(a + b) * 8",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0012950000000273576
+  },
+  {
+    "targil_id": 5,
+    "targil": "(a + b) * 8",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.008402399999965837
+  },
+  {
+    "targil_id": 5,
+    "targil": "(a + b) * 8",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.339032
+  },
+  {
+    "targil_id": 6,
+    "targil": "sqrt(c^2 + d^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0248776
+  },
+  {
+    "targil_id": 6,
+    "targil": "sqrt(c^2 + d^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.00187389999973675
+  },
+  {
+    "targil_id": 6,
+    "targil": "sqrt(c^2 + d^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.017873599999973067
+  },
+  {
+    "targil_id": 6,
+    "targil": "sqrt(c^2 + d^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.482566
+  },
+  {
+    "targil_id": 7,
+    "targil": "log(b) + c",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.004629
+  },
+  {
+    "targil_id": 7,
+    "targil": "log(b) + c",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.003669800000352552
+  },
+  {
+    "targil_id": 7,
+    "targil": "log(b) + c",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.014943899999991572
+  },
+  {
+    "targil_id": 7,
+    "targil": "log(b) + c",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.266374
+  },
+  {
+    "targil_id": 8,
+    "targil": "abs(d - b)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0023878
+  },
+  {
+    "targil_id": 8,
+    "targil": "abs(d - b)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0020174999999653664
+  },
+  {
+    "targil_id": 8,
+    "targil": "abs(d - b)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.008648699999980636
+  },
+  {
+    "targil_id": 8,
+    "targil": "abs(d - b)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.333153
+  },
+  {
+    "targil_id": 9,
+    "targil": "b * 2",
+    "tnai": "a > 5",
+    "targil_false": "b / 2",
+    "method": "CSharp-Compiled",
+    "run_time": 0.0025785
+  },
+  {
+    "targil_id": 9,
+    "targil": "b * 2",
+    "tnai": "a > 5",
+    "targil_false": "b / 2",
+    "method": "Python-Numba",
+    "run_time": 0.002656399999978021
+  },
+  {
+    "targil_id": 9,
+    "targil": "b * 2",
+    "tnai": "a > 5",
+    "targil_false": "b / 2",
+    "method": "Python-NumPy",
+    "run_time": 0.023654899999996815
+  },
+  {
+    "targil_id": 9,
+    "targil": "b * 2",
+    "tnai": "a > 5",
+    "targil_false": "b / 2",
+    "method": "SQL-Dynamic",
+    "run_time": 0.27507
+  },
+  {
+    "targil_id": 10,
+    "targil": "a + 1",
+    "tnai": "b < 10",
+    "targil_false": "a - 1",
+    "method": "CSharp-Compiled",
+    "run_time": 0.0027607
+  },
+  {
+    "targil_id": 10,
+    "targil": "a + 1",
+    "tnai": "b < 10",
+    "targil_false": "a - 1",
+    "method": "Python-Numba",
+    "run_time": 0.0017598999993424513
+  },
+  {
+    "targil_id": 10,
+    "targil": "a + 1",
+    "tnai": "b < 10",
+    "targil_false": "a - 1",
+    "method": "Python-NumPy",
+    "run_time": 0.02126770000000988
+  },
+  {
+    "targil_id": 10,
+    "targil": "a + 1",
+    "tnai": "b < 10",
+    "targil_false": "a - 1",
+    "method": "SQL-Dynamic",
+    "run_time": 0.264841
+  },
+  {
+    "targil_id": 11,
+    "targil": "1",
+    "tnai": "a == c",
+    "targil_false": "0",
+    "method": "CSharp-Compiled",
+    "run_time": 0.0020364
+  },
+  {
+    "targil_id": 11,
+    "targil": "1",
+    "tnai": "a == c",
+    "targil_false": "0",
+    "method": "Python-Numba",
+    "run_time": 0.0016752999999880558
+  },
+  {
+    "targil_id": 11,
+    "targil": "1",
+    "tnai": "a == c",
+    "targil_false": "0",
+    "method": "Python-NumPy",
+    "run_time": 0.005716500000005453
+  },
+  {
+    "targil_id": 11,
+    "targil": "1",
+    "tnai": "a == c",
+    "targil_false": "0",
+    "method": "SQL-Dynamic",
+    "run_time": 0.225258
+  },
+  {
+    "targil_id": 12,
+    "targil": "sqrt(abs(a - d)) + log(c^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "CSharp-Compiled",
+    "run_time": 0.0202684
+  },
+  {
+    "targil_id": 12,
+    "targil": "sqrt(abs(a - d)) + log(c^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-Numba",
+    "run_time": 0.0061649000008401345
+  },
+  {
+    "targil_id": 12,
+    "targil": "sqrt(abs(a - d)) + log(c^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "Python-NumPy",
+    "run_time": 0.018993900000054964
+  },
+  {
+    "targil_id": 12,
+    "targil": "sqrt(abs(a - d)) + log(c^2)",
+    "tnai": null,
+    "targil_false": null,
+    "method": "SQL-Dynamic",
+    "run_time": 0.533145
+  },
+  {
+    "targil_id": 13,
+    "targil": "(a + b + c + d) / 4",
+    "tnai": "a + b > c + d",
+    "targil_false": "sqrt(abs(a - d)) + log(c^2)",
+    "method": "CSharp-Compiled",
+    "run_time": 0.0157716
+  },
+  {
+    "targil_id": 13,
+    "targil": "(a + b + c + d) / 4",
+    "tnai": "a + b > c + d",
+    "targil_false": "sqrt(abs(a - d)) + log(c^2)",
+    "method": "Python-Numba",
+    "run_time": 0.01634329999978945
+  },
+  {
+    "targil_id": 13,
+    "targil": "(a + b + c + d) / 4",
+    "tnai": "a + b > c + d",
+    "targil_false": "sqrt(abs(a - d)) + log(c^2)",
+    "method": "Python-NumPy",
+    "run_time": 0.05240499999996473
+  },
+  {
+    "targil_id": 13,
+    "targil": "(a + b + c + d) / 4",
+    "tnai": "a + b > c + d",
+    "targil_false": "sqrt(abs(a - d)) + log(c^2)",
+    "method": "SQL-Dynamic",
+    "run_time": 1.041535
+  }
+]

@@ -19,3 +19,6 @@ __pycache__/
 Thumbs.db
 .DS_Store
 .vs/
+
+# Claude Code tooling config (dev-server launch, not part of the solution)
+.claude/
